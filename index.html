@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="คู่มือท่องเที่ยวประเทศไทย ค้นหาจุดหมายตามสไตล์การเดินทาง วางแผนทริป และค้นพบอาหาร วัฒนธรรม และธรรมชาติ">
+  <meta name="theme-color" content="#16473c">
+  <title>Explore Thailand | ออกไปค้นพบประเทศไทย</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#destinations">ข้ามไปยังจุดหมายปลายทาง</a>
+<header class="header">
+  <nav class="nav wrap" aria-label="เมนูหลัก">
+    <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">✳</span><span>Explore<span class="brand-accent">Thailand.</span><small>ออกไปค้นพบเมืองไทย</small></span></a>
+    <button id="menuButton" class="icon-button menu-button" aria-label="เปิดเมนู" aria-expanded="false" aria-controls="navLinks">☰</button>
+    <div id="navLinks" class="nav-links">
+      <a href="#home">หน้าแรก</a><a href="#destinations">จุดหมาย</a><a href="#experiences">ประสบการณ์</a><a href="#seasons">ฤดูกาล</a><a href="#tips">คู่มือเดินทาง</a>
+    </div>
+    <div class="nav-actions"><button id="themeButton" class="icon-button" aria-label="เปิดโหมดมืด" title="เปลี่ยนธีม">☾</button><button id="savedButton" class="saved-button">♡ <span>ทริปของฉัน</span> <span id="savedCount">0</span></button></div>
+  </nav>
+  <div class="progress-track"><div id="progressBar"></div></div>
+</header>
+<main>
+<section id="home" class="hero" aria-label="สถานที่ท่องเที่ยวเด่น">
+  <div class="hero-image" id="heroImage"></div><div class="hero-shade"></div>
+  <div class="wrap hero-inner">
+    <p class="hero-kicker">THAILAND TRAVEL GUIDE</p>
+    <h1>เมืองไทย<br>มีอะไรให้ค้นพบ<span>.</span></h1>
+    <p class="hero-description">จากยอดเขาและวัดเก่าแก่ สู่ทะเลสีครามและอาหารริมทาง<br class="desktop-break"> เริ่มต้นการเดินทางครั้งใหม่ในแบบของคุณ</p>
+    <a class="primary-button" href="#destinations">ค้นหาจุดหมายปลายทาง</a>
+    <div class="hero-bottom">
+      <div><span class="hero-pin">●</span> <span id="heroLocation">หมู่เกาะพีพี · กระบี่</span></div>
+      <div class="slide-controls"><button class="slide-button" id="prevSlide" aria-label="ภาพก่อนหน้า">‹</button><div id="slideDots" class="dots"></div><button class="slide-button" id="nextSlide" aria-label="ภาพถัดไป">›</button></div>
+    </div>
+  </div>
+</section>
+
+<section id="destinations" class="section wrap">
+  <div class="section-heading"><div><p class="eyebrow">FIND YOUR NEXT ADVENTURE</p><h2>จุดหมายที่ไม่ควรพลาด</h2><p>เลือกสไตล์การเดินทางที่ชอบ แล้วค้นพบสถานที่ที่ใช่สำหรับคุณ</p></div><label class="search-field"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="ค้นหาจังหวัดหรือสถานที่..." aria-label="ค้นหาสถานที่ท่องเที่ยว"></label></div>
+  <div class="filter-row" aria-label="ตัวกรองจุดหมาย"><div id="filters" class="filters"><button data-filter="all" class="active" aria-pressed="true">ทั้งหมด</button><button data-filter="city" aria-pressed="false">เมืองและวัฒนธรรม</button><button data-filter="mountain" aria-pressed="false">ภูเขา</button><button data-filter="beach" aria-pressed="false">ทะเล</button><button data-filter="nature" aria-pressed="false">ธรรมชาติ</button></div><p id="resultCount" aria-live="polite">8 จุดหมาย</p></div>
+  <div class="destination-grid" id="destinationGrid"></div>
+  <noscript><p>กรุณาเปิด JavaScript เพื่อค้นหาและดูรายละเอียดสถานที่ กรุงเทพฯ, เชียงใหม่, กระบี่, อยุธยา, ภูเก็ต, เชียงราย, สุราษฎร์ธานี และกาญจนบุรี</p></noscript>
+</section>
+
+<section id="experiences" class="experiences section">
+  <div class="wrap"><div class="section-heading"><div><p class="eyebrow">MORE THAN A DESTINATION</p><h2>สัมผัสเสน่ห์ของเมืองไทย</h2><p>เติมเต็มทริปด้วยประสบการณ์ที่สะท้อนวิถีชีวิตและธรรมชาติของไทย</p></div></div>
+    <div class="experience-grid">
+      <article class="experience-card"><img src="images/bangkok-evening.jpg" alt="วัดอรุณริมแม่น้ำเจ้าพระยาในยามเย็น" loading="lazy"><div><p class="eyebrow">CULTURE</p><h3>วัดและเรื่องราวในอดีต</h3><p>เดินชมสถาปัตยกรรมในกรุงเทพฯ และร่องรอยราชธานีเก่าที่อยุธยา เรียนรู้ประวัติศาสตร์และความเชื่อของชุมชน</p><button data-jump="city" class="text-button">สำรวจวัฒนธรรม</button></div></article>
+      <article class="experience-card"><img src="images/food.jpg" alt="ผัดไทยพร้อมเครื่องเคียง" loading="lazy"><div><p class="eyebrow">LOCAL FOOD</p><h3>ลิ้มรสอาหารท้องถิ่น</h3><p>ลองผัดไทยและอาหารริมทางในกรุงเทพฯ ข้าวซอยรสเข้มข้นทางเหนือ และอาหารใต้ที่เต็มไปด้วยเครื่องเทศ</p><a class="text-button" href="#food">ดูเมนูแนะนำ</a></div></article>
+      <article class="experience-card"><img src="images/khaosok.jpg" alt="ทะเลสาบเชี่ยวหลานและภูเขาหินปูน" loading="lazy"><div><p class="eyebrow">OUTDOORS</p><h3>ใกล้ชิดธรรมชาติ</h3><p>พายเรือในทะเลสาบ ชมผืนป่า และเดินตามเส้นทางธรรมชาติ โดยเลือกกิจกรรมที่เหมาะกับสภาพอากาศและระดับความพร้อม</p><button data-jump="nature" class="text-button">สำรวจธรรมชาติ</button></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="seasons" class="section wrap">
+  <div class="section-heading"><div><p class="eyebrow">WHEN TO GO</p><h2>เที่ยวไทย ฤดูไหนดี?</h2><p>เลือกช่วงเวลาที่ตรงกับกิจกรรมที่คุณอยากสัมผัส</p></div></div>
+  <div class="season-layout"><div class="season-tabs" role="group" aria-label="เลือกฤดูกาล"><button class="season-tab active" data-season="cool" aria-pressed="true"><span>❄</span><span><strong>ฤดูหนาว</strong><small>พ.ย. – ก.พ.</small></span></button><button class="season-tab" data-season="hot" aria-pressed="false"><span>☀</span><span><strong>ฤดูร้อน</strong><small>มี.ค. – พ.ค.</small></span></button><button class="season-tab" data-season="rain" aria-pressed="false"><span>☂</span><span><strong>ฤดูฝน</strong><small>มิ.ย. – ต.ค.</small></span></button></div><div id="seasonPanel" class="season-panel" aria-live="polite"><img id="seasonImage" src="images/chiangmai.jpg" alt="วัดพระธาตุดอยสุเทพ"><div><p id="seasonLabel" class="eyebrow">COOL SEASON</p><h3 id="seasonTitle">อากาศเย็นสบาย เหมาะกับการเที่ยวเหนือ</h3><p id="seasonText">เดินชมเมืองเก่าเชียงใหม่และวัดในเชียงราย ชมวิวบนภูเขา และเพลิดเพลินกับอากาศเย็นในช่วงเช้า</p><p id="seasonTip" class="season-tip">เตรียมเสื้อกันหนาวสำหรับพื้นที่สูงและจองที่พักล่วงหน้าในช่วงเทศกาล</p></div></div></div>
+  <p class="note">ช่วงฤดูเป็นภาพรวมโดยประมาณ ฤดูฝนและมรสุมในภาคใต้อาจแตกต่างกันระหว่างฝั่งอันดามันและอ่าวไทย</p>
+</section>
+
+<section id="food" class="section food-section">
+ <div class="wrap food-layout"><div><p class="eyebrow">TASTE OF THAILAND</p><h2>กินตามรอย<br>รสชาติท้องถิ่น</h2><p>อาหารแต่ละภาคมีเอกลักษณ์ ทั้งวัตถุดิบ เครื่องเทศ และวิธีปรุง ลองเลือกเมนูขึ้นชื่อระหว่างเดินทาง</p><div class="food-list"><article><h3>ผัดไทย <span>ภาคกลาง</span></h3><p>เส้นผัดซอสมะขาม หวานเปรี้ยวกลมกล่อม เสิร์ฟกับถั่วงอกและมะนาว</p></article><article><h3>ข้าวซอย <span>ภาคเหนือ</span></h3><p>บะหมี่แกงกะทิรสเครื่องเทศ เสิร์ฟกับเส้นกรอบและผักดอง</p></article><article><h3>ส้มตำ <span>ภาคอีสาน</span></h3><p>มะละกอสับคลุกรสเปรี้ยว เผ็ด เค็ม มักรับประทานกับข้าวเหนียว</p></article><article><h3>แกงไตปลา <span>ภาคใต้</span></h3><p>แกงรสจัดที่โดดเด่นด้วยเครื่องแกงและไตปลา</p></article></div></div><figure><img src="images/food.jpg" loading="lazy" alt="อาหารไทย ผัดไทยพร้อมเครื่องเคียง"><figcaption>ผัดไทย · หนึ่งในรสชาติที่ควรลอง</figcaption></figure></div>
+</section>
+
+<section id="tips" class="section wrap">
+  <div class="section-heading"><div><p class="eyebrow">TRAVEL SMART</p><h2>เตรียมตัวก่อนออกเดินทาง</h2><p>ข้อมูลพื้นฐานช่วยให้ทริปของคุณราบรื่นและเคารพสถานที่ที่ไปเยือน</p></div></div>
+  <div class="tips-layout"><div class="tip-summary"><h3>เช็กลิสต์ก่อนเที่ยว</h3><p>เก็บรายการสิ่งที่ต้องเตรียมไว้ในอุปกรณ์นี้</p><div id="checklist"><label><input type="checkbox" value="weather"> ตรวจสอบสภาพอากาศและเส้นทาง</label><label><input type="checkbox" value="transport"> วางแผนการเดินทางและจองที่พัก</label><label><input type="checkbox" value="clothes"> เตรียมเสื้อผ้าให้เหมาะกับสถานที่</label><label><input type="checkbox" value="essentials"> พกน้ำดื่ม ครีมกันแดด และของจำเป็น</label><label><input type="checkbox" value="rules"> อ่านกฎของวัดและอุทยาน</label></div><div class="check-progress"><span id="checkCount">0 / 5 รายการ</span><div><div id="checkBar"></div></div></div></div>
+   <div class="faq"><details><summary>เดินทางระหว่างจังหวัดอย่างไร?</summary><p>เลือกเครื่องบิน รถไฟ รถโดยสาร หรือรถเช่าตามระยะทางและงบประมาณ สำหรับเกาะควรตรวจสอบรอบเรือและสภาพทะเลก่อนเดินทาง</p></details><details><summary>ควรแต่งตัวอย่างไรเมื่อไปวัด?</summary><p>สวมเสื้อปิดไหล่และกางเกงหรือกระโปรงคลุมเข่า ถอดรองเท้าก่อนเข้าบริเวณที่กำหนด และหลีกเลี่ยงเสียงดัง</p></details><details><summary>เที่ยวหน้าฝนต้องระวังอะไร?</summary><p>ตรวจสอบประกาศสภาพอากาศและข้อจำกัดการเข้าชมอุทยาน หลีกเลี่ยงน้ำตกหรือทะเลเมื่อมีคำเตือนจากเจ้าหน้าที่</p></details><details><summary>เที่ยวอย่างรับผิดชอบทำอย่างไร?</summary><p>ลดขยะพลาสติก ไม่จับหรือรบกวนสัตว์ป่า ไม่เก็บปะการัง และสนับสนุนร้านค้าท้องถิ่น</p></details><details><summary>ดูแหล่งข้อมูลเพิ่มเติมได้ที่ไหน?</summary><p>ค้นหาข้อมูลล่าสุดจาก <a href="https://thai.tourismthailand.org/" target="_blank" rel="noopener noreferrer">การท่องเที่ยวแห่งประเทศไทย</a> และ <a href="https://www.dnp.go.th/" target="_blank" rel="noopener noreferrer">กรมอุทยานแห่งชาติ</a> ก่อนเดินทาง</p></details></div></div>
+</section>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#home"><span class="brand-mark">✳</span><span>ExploreThailand.<small>ออกไปค้นพบเมืองไทย</small></span></a><p>เว็บไซต์สำหรับ Discovery Piscine Rush · 42 Bangkok</p><div><button class="text-button" id="creditsButton">แหล่งที่มาของภาพ</button><a href="#home" class="text-button">กลับขึ้นด้านบน</a></div></div></footer>
+<button id="backTop" class="back-top" aria-label="กลับขึ้นด้านบน" hidden>↑</button>
+<dialog id="detailDialog" class="dialog"><div id="detailContent"></div><button class="dialog-close" data-close aria-label="ปิดรายละเอียด">×</button></dialog>
+<dialog id="savedDialog" class="dialog saved-dialog"><button class="dialog-close" data-close aria-label="ปิดรายการโปรด">×</button><div class="dialog-body"><p class="eyebrow">YOUR TRIP</p><h2>ทริปของฉัน</h2><p>จุดหมายที่คุณบันทึกไว้ในอุปกรณ์นี้</p><div id="savedList"></div><button id="clearSaved" class="outline-button">ล้างรายการ</button></div></dialog>
+<dialog id="creditsDialog" class="dialog saved-dialog"><button class="dialog-close" data-close aria-label="ปิดแหล่งที่มาภาพ">×</button><div class="dialog-body"><h2>แหล่งที่มาของภาพ</h2><p>ภาพถ่ายจริงของสถานที่และอาหารจากแหล่งที่ระบุด้านล่าง</p><ul id="creditList"></ul></div></dialog>
+<div id="toast" class="toast" role="status" hidden></div>
+</body>
+</html>
